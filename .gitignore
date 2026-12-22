@@ -1,0 +1,39 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+.obsidian/
+
+# Altium Designer temporary / backup / history files
+History/
+__Previews/
+*.~*
+*.Zip
+*.zip
+*.PrjPcbStructure
+Project Outputs*/
+
+# SolidWorks lock & temporary files
+~$*
+*.SLDPRT.tmp
+*.SLDASM.tmp
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+*.hex
+*.elf
+*.bin
+
+# Large raw video media (host demo videos in GitHub Releases instead)
+*.mov
+*.mp4
+*.avi
+*.mkv
+
+# Office temporary lock files
+.~lock.*
